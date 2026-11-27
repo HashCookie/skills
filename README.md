@@ -1,7 +1,5 @@
 # skills
 
-我平时整理的 Agent Skills 集合，给 Antigravity、Cursor、Claude Code、Codex 这类支持 Agent Skills 的工具用。后面有顺手的工作流和避坑经验会陆续往这里加。
-
 ## 安装
 
 安装仓库里的全部 skill：
